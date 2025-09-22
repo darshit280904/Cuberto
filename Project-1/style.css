@@ -1,0 +1,248 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "montserrat";
+}
+*::selection{
+    background-color: black;
+    color: white;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+#main{
+    width: 100%;
+    background-color: #fff;
+}
+#home{
+    width: 100%;
+    min-height: 100vh;
+}
+#nav{
+    display: flex;
+    width: 100%;
+    padding: 30px 50px;
+    align-items: center;
+    justify-content: space-between;
+}
+#nav img{
+    width: 100px;
+    user-select: none;
+    cursor: pointer;
+    transition-duration: 0.3s;
+}
+#nav img:hover{
+    scale: 1.2;
+}
+
+#nav #right {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+#nav a{
+    text-decoration: none;
+    font-weight: 400;
+    font-size: 1.1vw;
+    color: black;
+    letter-spacing: 0;
+}
+#nav i{
+    margin-top: 3px;
+    font-size: 18px;
+}
+
+#homemain{
+    padding : 10vw 8vw;
+}
+#homemain h1{
+    font-weight: 500;
+    font-size: 1.4vw;
+}
+.headings{
+    display: flex;
+    gap: 40px;
+}
+
+#homemain .headings h1{
+    color: transparent;
+    -webkit-text-stroke: 0.8px black;
+    font-size: 7vw;
+    font-weight: 600;
+    letter-spacing: -4px;
+    line-height: 1.1;
+    transition-duration: 0.2s;
+}
+#homemain .headings h1::selection{
+    background-color: rgb(52, 52, 52) !important;
+    color: white;
+}
+#homemain .headings h1:hover{
+    color: black;
+}
+#home #homelast{
+    margin-top: 70px;
+    padding: 4vw 8vw;
+    font-weight: 500;
+    font-size: 1.7vw;
+    letter-spacing: 2px;
+}
+#featured{
+    padding: 10vw 8vw;
+}
+#fheading h1{
+    font-size: 3vw;
+    font-weight: 600;
+    line-height: 1;
+}
+#fheading h1::selection{
+    background-color: rgb(52, 52, 52) !important;
+    color: white;
+}
+#fheading h1:nth-child(2){
+    color: transparent;
+    -webkit-text-stroke: 1px black;
+    letter-spacing: 5px;
+}
+#fimages{
+    width: 100%;
+    height: 100vh;
+    margin-top: 5vw;
+    display: flex;
+    justify-content: space-between;
+}
+#fleft{
+    overflow: hidden;
+    width: 45%;
+    height: inherit;
+}
+.fleftelm{
+    width: 100%;
+    height: inherit;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.fleftelm h1{
+    font-size: 2vw;
+    text-transform: capitalize;
+    font-weight: 500;
+    margin: 2vw 0;
+}
+.fleftelm h3{
+    font-size: 1.5vw;
+    font-weight: 400;
+}
+.fleftelm h4{
+    opacity: 0.5;
+    font-weight: 700;
+}
+#fright{
+    width: 45%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    height: inherit;
+}
+#fright .images{
+    width: 90%;
+    height: 80%;
+    position: relative;
+    overflow: hidden;
+}
+#fright .images img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.btndiv{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.btndiv button{
+    padding: 1.3vw 3vw;
+    border-radius: 100px;
+    border: 1px solid #e6e6e6;
+    background-color: white;
+    font-size: 1vw;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    transition-duration: 0.3s;
+}
+.btndiv button:hover{
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+#dev{
+    width: 100%;
+    padding: 10vw 8vw;
+}
+#dev h1{
+    font-size: 3vw;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+#dev p{
+    margin-top: 20px;
+    letter-spacing: 2px;
+    font-size: 1.2vw;
+    line-height: 3.5vh;
+}
+#slides{
+    padding: 1vw 3.5vw;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 4%;
+}
+#slide{
+    width: 30%;
+}
+#slide #img{
+    width: 100%;
+    height: 250px;
+    background-color: yellow;
+}
+#slide #tag{
+    margin: 15px 0;
+    padding: 10px 22px;
+    width: fit-content;
+    background-color: #f7f7f7;
+    border-radius: 100px;
+}
+
+#slide1 h3{
+    font-size: 0.8vw;
+    font-weight: 400;
+    letter-spacing: -.5px;
+}
+#new {
+    padding: 10vw 8vw;
+}
+#new h1{
+    font-size: 2.6vw;
+    font-weight: 500;
+}
+#slides2{
+    padding: 1vw 3.5vw;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 4%;
+}
+#slides2 #slide1 #img img{
+    justify-content: space-between;
+    width: 250px;
+} 
+#slide1 #tag{
+    margin: 15px 0;
+    padding: 5px 0px;
+    width: fit-content;
+    border-radius: 100px;
+    font-weight: 500;
+}
